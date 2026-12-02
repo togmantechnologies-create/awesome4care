@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awesome4care.co.uk/sitemap.xml

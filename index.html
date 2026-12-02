@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Awesome4Care | Companionship &amp; Home Care Services in the UK</title>
+    <meta name="description" content="Awesome4Care provides CQC-aligned Compassionate companionship, domiciliary, personal and home care services across the UK. Awesome4Care empowers people to live independently with dignity." />
+    <meta name="author" content="Awesome4Care" />
+    <meta name="keywords" content="healthcare training UK, CQC training, companion care UK, NHS consulting, online care courses, CPD accredited, DBS checked carers" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" href="https://hercules-cdn.com/file_sZeFNhhdq6e0nN4qK46Tx73a" />
+    <meta property="og:title" content="Awesome4Care | Companionship &amp; Home Care Services in the UK" />
+    <meta property="og:description" content="Awesome4Care provides CQC-aligned Compassionate companionship, domiciliary, personal and home care services across the UK. Awesome4Care empowers people to live independently with dignity." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://hercules-cdn.com/cdn-cgi/image/w=1200,h=630,q=85,fit=cover,format=auto/file_JliLfdTnR3x3AL0KBlDy3MEM" />
+    <meta property="og:image:type" content="image/png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://hercules-cdn.com/cdn-cgi/image/w=1200,h=630,q=85,fit=cover,format=auto/file_JliLfdTnR3x3AL0KBlDy3MEM" />
+    <meta name="twitter:site" content="@Awesome4Care" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Merriweather:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+      crossorigin
+    />
+
+    <!-- Detect dark mode preference and set the class before next-themes loads. This avoids a flash of unstyled content (FOUC) when the page loads. -->
+    <script>
+      try {
+        let theme = localStorage.getItem("theme");
+        if (theme === "system" || !theme) {
+          let prefersDark = window.matchMedia(
+            "(prefers-color-scheme: dark)",
+          ).matches;
+          theme = prefersDark ? "dark" : "light";
+        }
+        document.documentElement.classList.add(theme);
+      } catch (e) {}
+    </script>
+
+    <link href="/src/index.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

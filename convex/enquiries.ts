@@ -17,7 +17,7 @@ export const submit = mutation({
     if (!emailRegex.test(args.email)) {
       throw new ConvexError({ code: "BAD_REQUEST", message: "Please provide a valid email address." });
     }
-    return await ctx.db.insert("care_inquiries", {
+    return await ctx.db.insert("enquiries", {
       name: args.name.trim(),
       email: args.email.trim().toLowerCase(),
       phone: args.phone?.trim() || undefined,
